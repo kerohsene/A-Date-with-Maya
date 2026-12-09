@@ -92,7 +92,7 @@ button:focus-visible,textarea:focus-visible,input:focus-visible{outline:.3cqw so
 textarea{width:100%;height:100%;resize:none;background:#1c0a0a;color:var(--cream);border:.3cqw solid var(--ink);border-radius:1cqw;padding:1.2cqw;font:1.5cqw/1.5 ui-monospace,Menlo,Consolas,monospace}
 label.r{display:flex;gap:1.4cqw;align-items:center;margin-bottom:1.4cqw}
 input[type=range]{accent-color:var(--hoodie)}
-#vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 58%,#1a060699 100%)}
+#vig{position:absolute;inset:0;pointer-events:none;transition:opacity .9s;background:radial-gradient(ellipse at 50% 45%,transparent 58%,#1a060699 100%)}
 #fade{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none;transition:opacity .32s;z-index:9}
 #fade.on{opacity:1}
 #toast{position:absolute;left:50%;top:5cqw;transform:translate(-50%,-1cqw);padding:.6cqw 1.8cqw;background:var(--cream);color:#2a1414;border:.3cqw solid var(--ink);border-radius:99px;font:600 1.8cqw var(--ui);opacity:0;transition:.25s;z-index:10;pointer-events:none}
@@ -445,6 +445,7 @@ function setTalk(id){SPK=id||null;document.querySelectorAll("#sprites .sp").forE
 function renderScene(instant){
   const back=flip?$("#b2"):$("#b1"),front=flip?$("#b1"):$("#b2");
   const css=bgCss(BG[S.bg]||"#000");
+  $("#vig").style.opacity=(/^#[0-9a-f]{6}$/i.test(BG[S.bg]||"")&&lum(BG[S.bg])>.8)?0:1;   /* no dark edge shading on a plain white screen */
   if(back.dataset.k!=S.bg||instant){front.style.background=css;front.dataset.k=S.bg;front.style.opacity=1;back.style.opacity=0;flip^=1}
   const box=$("#sprites"),old={};[...box.children].forEach(d=>old[d.dataset.id]=d);
   Object.entries(S.sp).forEach(([id,s])=>{let d=old[id];delete old[id];
