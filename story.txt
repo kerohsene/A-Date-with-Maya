@@ -78,6 +78,12 @@ track menu "music/Naar Huis (Going Home).mp3"
 
 # Reprise: plays after the credits, on a loop (the word "loop" at the end makes a track repeat).
 track reprise "music/Naar Huis (Reprise).mp3" loop
+
+# Maya's room scene: starts when the hallway appears and keeps looping through the whole scene.
+track pasfoto "music/Pasfoto (Passport Photo) - Ongezellig OST.mp3" loop
+
+# Epilogue on the white screen: loops until the credits song takes over.
+track jetaime "music/Je t'aime (I Love You) - Ongezellig OST.mp3" loop
 menumusic menu
 
 # ============================================================
@@ -203,6 +209,7 @@ soei: Hey {player}! She's in her room right now, as I said before, but.. yeah.
 mc: Alright, thank you.
 
 scene hallway
+music pasfoto
 wait 2
 scene mayaroom_dark
 "…"
@@ -256,6 +263,7 @@ mc: Take all the time you need, Maya. I'm right here with you.
 #  EPILOGUE: fade into a plain white background, no characters, only the text box.
 # ------------------------------------------------------------
 scene white
+music jetaime
 wait 1.2
 "Well, that's the end of my many stories."
 "I know it doesn't seem much to you, but it was the day of Maya's promise, which led into the best future of my- no, our lives."
