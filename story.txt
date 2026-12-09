@@ -36,9 +36,12 @@ reservednames Maya, Mymy, Coco, Soei, Vera, Ravi
 
 # --- BACKGROUNDS (files go in the images folder) ---
 bg black #000
+# A plain white screen for the epilogue (leave it as a 6-digit colour so the dark edge shading turns off).
+bg white #ffffff
 bg classroom images/classroom.png
 bg mcbedroom images/mcbedroom.png
 bg housefrontdoor images/housefrontdoor.png
+bg hallway images/hallway_bg.png
 bg mayaroom images/mayaroom.png
 bg mayaroom_dark images/mayaroom_dark.png
 
@@ -199,6 +202,8 @@ show soei center neutral
 soei: Hey {player}! She's in her room right now, as I said before, but.. yeah.
 mc: Alright, thank you.
 
+scene hallway
+wait 2
 scene mayaroom_dark
 "…"
 "It's dark here."
@@ -234,10 +239,33 @@ show maya center cryopenlookingdown
 "Maya, with tears pouring down her face, looks at me."
 
 cg crycg
-maya: .. I have something to tell you..
-mc: Yeah?
-maya: .. the story isnt finished and im leaving off right here
-mc: thanks for reading and playing a date with maya, more updates soon
+maya: .. I feel like I won't fit in.
+mc: You don't have to worry about fitting in, Maya. We don't have to go anywhere big or fancy. I'm just happy being here with you.
+maya: .. You mean that..?
+mc: Yes, Maya, I truly mean it. If this is something you wouldn't want to do, I won't force you.
+maya: .. I- Okay.
+mc: So, what do you wanna do now? Since you're the boss.
+maya: ..
+maya: Don't make me laugh.
+"Maya lets out a small chuckle."
+maya: .. But I swear! I'll get better, and go out in public.. with you.. b-by my side.
+"Is she flustered? Or just nervous."
+mc: Take all the time you need, Maya. I'm right here with you.
+
+# ------------------------------------------------------------
+#  EPILOGUE: fade into a plain white background, no characters, only the text box.
+# ------------------------------------------------------------
+scene white
+wait 1.2
+"Well, that's the end of my many stories."
+"I know it doesn't seem much to you, but it was the day of Maya's promise, which led into the best future of my- no, our lives."
+"Maya did eventually go through her promise, like, 3 years later."
+"10 years after that (I know, long.) We got married."
+"A Year later, we had our first kid. His name was Ruben. Ruben Schoppenboer."
+"2 Years later, he got a sister, her name was Eefje Schoppenboer."
+"Now, Ruben is 15, while Eefje is 13."
+"Me and Maya are still together, in a healthy, happy marriage."
+"Now isn't that a good ending?"
 
 # ------------------------------------------------------------
 #  CREDITS
