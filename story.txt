@@ -41,7 +41,7 @@ bg white #ffffff
 bg classroom images/classroom.png
 bg mcbedroom images/mcbedroom.png
 bg housefrontdoor images/housefrontdoor.png
-bg hallway images/hallway_bg.png
+bg hallway images/hallway.png
 bg mayaroom images/mayaroom.png
 bg mayaroom_dark images/mayaroom_dark.png
 
